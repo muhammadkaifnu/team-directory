@@ -1,0 +1,179 @@
+/**
+ * Employee Card Styles
+ * Modern card design with glassmorphism effects
+ */
+
+.employee-card {
+    background: var(--gradient-card);
+    border-radius: var(--radius-lg);
+    padding: var(--spacing-lg);
+    box-shadow: var(--shadow-md);
+    border: 1px solid var(--border-color);
+    transition: all var(--transition-base);
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+    animation: cardFadeIn 0.5s ease backwards;
+}
+
+/* Stagger animation for cards */
+.employee-card:nth-child(1) {
+    animation-delay: 0.1s;
+}
+
+.employee-card:nth-child(2) {
+    animation-delay: 0.15s;
+}
+
+.employee-card:nth-child(3) {
+    animation-delay: 0.2s;
+}
+
+.employee-card:nth-child(4) {
+    animation-delay: 0.25s;
+}
+
+.employee-card:nth-child(5) {
+    animation-delay: 0.3s;
+}
+
+.employee-card:nth-child(6) {
+    animation-delay: 0.35s;
+}
+
+@keyframes cardFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px) scale(0.95);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* Hover effect with glow */
+.employee-card:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--shadow-lg), var(--shadow-glow);
+    border-color: var(--primary-color);
+}
+
+.employee-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: var(--gradient-primary);
+    opacity: 0;
+    transition: opacity var(--transition-base);
+}
+
+.employee-card:hover::before {
+    opacity: 1;
+}
+
+/* ========== Avatar ========== */
+.employee-avatar {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto var(--spacing-md);
+    box-shadow: var(--shadow-md);
+    position: relative;
+    transition: all var(--transition-base);
+}
+
+.employee-card:hover .employee-avatar {
+    transform: scale(1.1) rotate(5deg);
+    box-shadow: var(--shadow-lg);
+}
+
+.employee-initials {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: white;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* ========== Employee Info ========== */
+.employee-info {
+    text-align: center;
+    margin-bottom: var(--spacing-md);
+}
+
+.employee-name {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: var(--spacing-xs);
+    transition: color var(--transition-fast);
+}
+
+.employee-card:hover .employee-name {
+    color: var(--accent-color);
+}
+
+.employee-role {
+    font-size: 0.95rem;
+    color: var(--text-secondary);
+    font-weight: 400;
+    line-height: 1.4;
+}
+
+/* ========== ID Badge ========== */
+.employee-badge {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--spacing-xs);
+    margin-top: var(--spacing-md);
+    padding-top: var(--spacing-md);
+    border-top: 1px solid var(--border-color);
+    font-size: 0.85rem;
+}
+
+.badge-label {
+    color: var(--text-muted);
+    font-weight: 500;
+}
+
+.badge-value {
+    color: var(--primary-color);
+    font-weight: 700;
+    background: rgba(102, 126, 234, 0.1);
+    padding: 0.25rem 0.5rem;
+    border-radius: var(--radius-sm);
+}
+
+/* ========== Responsive Design ========== */
+
+/* Mobile */
+@media (max-width: 480px) {
+    .employee-card {
+        padding: var(--spacing-md);
+    }
+
+    .employee-avatar {
+        width: 70px;
+        height: 70px;
+    }
+
+    .employee-initials {
+        font-size: 1.5rem;
+    }
+
+    .employee-name {
+        font-size: 1.1rem;
+    }
+
+    .employee-role {
+        font-size: 0.9rem;
+    }
+}

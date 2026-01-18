@@ -1,0 +1,11 @@
+{
+    "name": "team-directory-api",
+    "version": "1.0.0",
+    "author": "ColdFusion Developer",
+    "location": "luceeserver@6",
+    "scripts": {},
+    "installPaths": {
+        "coldbox": "coldbox",
+        "testbox": "testbox"
+    }
+}
