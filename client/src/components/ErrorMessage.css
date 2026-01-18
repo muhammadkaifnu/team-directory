@@ -1,0 +1,174 @@
+/**
+ * Error Message Styles
+ * User-friendly error display with troubleshooting info
+ */
+
+.error-container {
+    background: var(--surface);
+    border-radius: var(--radius-lg);
+    padding: var(--spacing-xl);
+    margin-top: var(--spacing-xl);
+    text-align: center;
+    border: 2px solid #ef4444;
+    box-shadow: var(--shadow-lg);
+    animation: shakeAndFadeIn 0.6s ease;
+}
+
+@keyframes shakeAndFadeIn {
+    0% {
+        opacity: 0;
+        transform: translateX(0);
+    }
+
+    10% {
+        transform: translateX(-10px);
+    }
+
+    20% {
+        transform: translateX(10px);
+    }
+
+    30% {
+        transform: translateX(-10px);
+    }
+
+    40% {
+        transform: translateX(10px);
+    }
+
+    50% {
+        transform: translateX(0);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* ========== Error Icon ========== */
+.error-icon {
+    font-size: 4rem;
+    margin-bottom: var(--spacing-md);
+    animation: bounce 1s ease infinite;
+}
+
+/* ========== Error Text ========== */
+.error-title {
+    font-size: 1.5rem;
+    color: #ef4444;
+    margin-bottom: var(--spacing-sm);
+    font-weight: 700;
+}
+
+.error-message {
+    color: var(--text-secondary);
+    font-size: 1.1rem;
+    margin-bottom: var(--spacing-lg);
+    padding: var(--spacing-sm);
+    background: rgba(239, 68, 68, 0.1);
+    border-radius: var(--radius-sm);
+    font-family: 'Courier New', monospace;
+}
+
+/* ========== Error Details ========== */
+.error-details {
+    background: var(--background);
+    border-radius: var(--radius-md);
+    padding: var(--spacing-lg);
+    margin: var(--spacing-lg) 0;
+    text-align: left;
+    border: 1px solid var(--border-color);
+}
+
+.error-detail-title {
+    font-weight: 600;
+    color: var(--text-primary);
+    margin-bottom: var(--spacing-sm);
+    font-size: 1rem;
+}
+
+.error-list {
+    list-style: none;
+    padding-left: 0;
+}
+
+.error-list li {
+    color: var(--text-secondary);
+    padding: var(--spacing-xs) 0;
+    padding-left: var(--spacing-md);
+    position: relative;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+.error-list li::before {
+    content: '→';
+    position: absolute;
+    left: 0;
+    color: var(--primary-color);
+    font-weight: bold;
+}
+
+.error-list code {
+    background: var(--surface);
+    padding: 0.25rem 0.5rem;
+    border-radius: var(--radius-sm);
+    font-size: 0.85rem;
+    color: var(--accent-color);
+    border: 1px solid var(--border-color);
+    font-family: 'Courier New', monospace;
+}
+
+/* ========== Retry Button ========== */
+.error-retry-btn {
+    background: var(--gradient-primary);
+    color: white;
+    border: none;
+    padding: var(--spacing-sm) var(--spacing-xl);
+    border-radius: var(--radius-md);
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all var(--transition-base);
+    box-shadow: var(--shadow-md);
+    margin-top: var(--spacing-md);
+}
+
+.error-retry-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-lg), var(--shadow-glow);
+}
+
+.error-retry-btn:active {
+    transform: translateY(0);
+}
+
+/* ========== Responsive Design ========== */
+
+/* Mobile */
+@media (max-width: 480px) {
+    .error-container {
+        padding: var(--spacing-lg);
+    }
+
+    .error-icon {
+        font-size: 3rem;
+    }
+
+    .error-title {
+        font-size: 1.25rem;
+    }
+
+    .error-message {
+        font-size: 0.95rem;
+    }
+
+    .error-list li {
+        font-size: 0.85rem;
+    }
+
+    .error-details {
+        padding: var(--spacing-md);
+    }
+}

@@ -1,0 +1,35 @@
+# ColdFusion / CommandBox
+api/.vscode/
+api/.cfide/
+api/WEB-INF/
+api/logs/
+api/.engine/
+api/.server.json
+api/teamdirectory.db
+
+# Node / React
+client/node_modules/
+client/dist/
+client/build/
+client/.env
+client/.env.local
+client/.vite/
+
+# IDE
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+config.bat
+node_modules
